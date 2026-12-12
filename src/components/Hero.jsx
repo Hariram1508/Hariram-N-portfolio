@@ -43,7 +43,7 @@ export default function Hero() {
         <div className="mt-5 flex flex-wrap justify-center gap-3 sm:mt-6 sm:gap-4 md:justify-start">
           <a
             href={profile.resume}
-            download="Hariram_N_Resume.pdf"
+            download="Hariram N (Resume).pdf"
             className="rounded-full border border-gray-600 px-4 py-1.5 text-xs font-semibold text-gray-900 transition-all duration-300 hover:scale-105 hover:bg-gray-100/90 hover:text-gray-800 hover:shadow-md sm:px-5 sm:py-2 sm:text-sm md:px-6 md:py-2.5 md:text-base"
           >
             Download CV

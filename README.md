@@ -1,5 +1,5 @@
 # Hariram N — Developer Portfolio
-
+ deployed at https://hariram-n-portfolio.vercel.app/    
 Personal portfolio website for **Hariram N**, Full Stack Developer, built with **React**, **Vite**, and **Tailwind CSS** in a clean white minimalist Poppins theme.
 
 ## Features
@@ -29,7 +29,7 @@ Open `http://localhost:5173` in your browser.
 
 ## Customize
 - Update profile details, education cards, internships, skills, and projects in `src/data/Portfolio.js`.
-- Replace `public/profile.jpeg` and `public/Hariram (Resume).pdf` as needed.
+- Replace `public/profile.jpeg`, `public/profile.jpg`, and `public/Hariram N (Resume).pdf` as needed.
 
 ## Scripts
 
