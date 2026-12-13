@@ -147,7 +147,7 @@ export const projects = [
     description:
       "MERN vehicle rental app with search, type and price filters, date-range booking with automatic price calculation, double-booking check, and admin panel.",
     tech: ["React", "Tailwind CSS", "Node.js", "Express", "MongoDB"],
-    live: "https://vehicle-rental-system-topaz.vercel.app",
+    live: "https://vehicle-rental-system-zbvi.vercel.app/",
     code: "https://github.com/Hariram1508/vehicle-rental-system",
   },
   {
