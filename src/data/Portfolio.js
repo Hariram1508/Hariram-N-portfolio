@@ -10,7 +10,7 @@ export const profile = {
   phone: "+91 9025489048",
   photo: "/profile.jpeg",
   aboutPhoto: "/profile.jpg",
-  resume: "/Hariram%20N%20(Resume).pdf",
+  resume: "/Hariram_N%20Resume_pdf.pdf",
   portfolioUrl: "https://hariram-n-portfolio.vercel.app",
   languages: ["English", "Tamil"],
   github: "https://github.com/Hariram1508",

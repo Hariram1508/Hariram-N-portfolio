@@ -6,7 +6,7 @@ Personal portfolio website for **Hariram N**, Full Stack Developer, built with *
 - Fully responsive layout (mobile, tablet, and desktop)
 - Clean light minimalist UI with **Poppins** typography and smooth scrolling
 - Sections: **Profile**, **About Me** (School & University cards + Bio), **Experience** (Skills & Internships), **Projects**, and **Contact**
-- Direct CV download (`public/Hariram (Resume).pdf`)
+- Direct CV download (`public/Hariram_N Resume_pdf.pdf`)
 - One-click email copy and toggleable email contact form
 - Animated mobile navigation menu
 
@@ -29,7 +29,7 @@ Open `http://localhost:5173` in your browser.
 
 ## Customize
 - Update profile details, education cards, internships, skills, and projects in `src/data/Portfolio.js`.
-- Replace `public/profile.jpeg`, `public/profile.jpg`, and `public/Hariram N (Resume).pdf` as needed.
+- Replace `public/profile.jpeg`, `public/profile.jpg`, and `public/Hariram_N Resume_pdf.pdf` as needed.
 
 ## Scripts
 
