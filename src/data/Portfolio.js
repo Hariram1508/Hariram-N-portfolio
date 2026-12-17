@@ -9,7 +9,7 @@ export const profile = {
   email: "hariramhariramn2004@gmail.com",
   phone: "+91 9025489048",
   photo: "/profile.jpeg",
-  aboutPhoto: "/profile.jpg",
+  aboutPhoto: "/profilie1.jpg.jpg",
   resume: "/Hariram_N%20Resume_pdf.pdf",
   portfolioUrl: "https://hariram-n-portfolio.vercel.app",
   languages: ["English", "Tamil"],
@@ -184,6 +184,17 @@ export const projects = [
     code: "https://github.com/Hariram1508/Restaurant-management",
   },
   {
+    title: "Hotel Booking System",
+    category: "Full Stack",
+    tag: "MERN · Live",
+    image: "/projects/Hotel-booking-system.jpg",
+    description:
+      "Full-stack hotel booking platform with role-based auth (Customer & Admin), room availability search, reservation booking, and management dashboard.",
+    tech: ["React 19", "Tailwind CSS", "Node.js", "Express", "MongoDB"],
+    live: "https://hotel-booking-system-xi-two.vercel.app/",
+    code: "https://github.com/Hariram1508/hotel-booking-system",
+  },
+  {
     title: "E-Learning Platform",
     category: "Full Stack",
     tag: "Full Stack",
@@ -192,6 +203,7 @@ export const projects = [
       "Full-stack online learning platform featuring structured frontend and backend services for course browsing and student learning.",
     tech: ["React", "Node.js", "Express", "JavaScript"],
     code: "https://github.com/Hariram1508/Elearning-platform",
+    
   },
   {
     title: "Student Marks Management",

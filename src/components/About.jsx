@@ -62,12 +62,12 @@ export default function About() {
           </a>
         </div>
 
-        <div className="group relative mx-auto aspect-square w-full max-w-[280px] sm:max-w-[340px] md:max-w-[380px]">
-          <div className="absolute inset-0 rounded-2xl bg-gradient-to-r from-gray-100/80 to-gray-200/80 shadow-sm transition-transform duration-300 group-hover:scale-105" />
+        <div className="group relative mx-auto w-full max-w-[280px] sm:max-w-[340px] md:max-w-[360px]">
+          <div className="absolute -inset-2 rounded-3xl bg-gradient-to-r from-gray-100/80 to-gray-200/80 shadow-sm transition-transform duration-300 group-hover:scale-105" />
           <img
             src={profile.aboutPhoto || profile.photo}
             alt={`Profile picture of ${profile.name}`}
-            className="relative z-10 h-full w-full rounded-2xl object-cover object-top shadow-md transition-transform duration-300 group-hover:scale-[1.02]"
+            className="relative z-10 h-auto w-full rounded-2xl object-contain shadow-md transition-transform duration-300 group-hover:scale-[1.02]"
           />
         </div>
       </div>

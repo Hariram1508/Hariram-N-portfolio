@@ -29,7 +29,7 @@ Open `http://localhost:5173` in your browser.
 
 ## Customize
 - Update profile details, education cards, internships, skills, and projects in `src/data/Portfolio.js`.
-- Replace `public/profile.jpeg`, `public/profile.jpg`, and `public/Hariram_N Resume_pdf.pdf` as needed.
+- Replace `public/profile.jpeg`, `public/profilie1.jpg.jpg`, and `public/Hariram_N Resume_pdf.pdf` as needed.
 
 ## Scripts
 
