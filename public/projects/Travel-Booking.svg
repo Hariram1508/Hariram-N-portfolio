@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="684" y1="94" x2="1056" y2="455" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B9E6F3"/>
+      <stop offset="1" stop-color="#F9D8AF"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="880" y1="325" x2="880" y2="508" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#45B7B0"/>
+      <stop offset="1" stop-color="#167B84"/>
+    </linearGradient>
+    <linearGradient id="hill" x1="803" y1="264" x2="1067" y2="420" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5B9B76"/>
+      <stop offset="1" stop-color="#286B61"/>
+    </linearGradient>
+    <filter id="shadow" x="48" y="52" width="1104" height="581" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset dy="12"/>
+      <feGaussianBlur stdDeviation="16"/>
+      <feComposite in2="hardAlpha" operator="out"/>
+      <feColorMatrix values="0 0 0 0 0.1 0 0 0 0 0.22 0 0 0 0 0.26 0 0 0 0.14 0"/>
+      <feBlend in2="BackgroundImageFix" result="effect1_dropShadow"/>
+      <feBlend in="SourceGraphic" in2="effect1_dropShadow" result="shape"/>
+    </filter>
+    <clipPath id="scene">
+      <rect x="639" y="126" width="465" height="358" rx="22"/>
+    </clipPath>
+  </defs>
+  <rect width="1200" height="675" fill="#F2F7F5"/>
+  <g filter="url(#shadow)">
+    <rect x="80" y="72" width="1040" height="515" rx="24" fill="white"/>
+    <path d="M104 72H1096C1109.25 72 1120 82.7452 1120 96V139H80V96C80 82.7452 90.7452 72 104 72Z" fill="white"/>
+    <circle cx="108" cy="106" r="6" fill="#F58A78"/>
+    <circle cx="130" cy="106" r="6" fill="#F3C66A"/>
+    <circle cx="152" cy="106" r="6" fill="#6BC49B"/>
+    <path d="M80 139H1120" stroke="#E8EFEC"/>
+    <path d="M120 111L130 91L140 111H120Z" fill="#13877F"/>
+    <path d="M127 105L130 99L133 105H127Z" fill="#F6B96B"/>
+    <text x="148" y="108" fill="#173B3D" font-family="Arial, sans-serif" font-size="17" font-weight="700">Wanderly</text>
+    <text x="682" y="108" fill="#526A68" font-family="Arial, sans-serif" font-size="13">Discover</text>
+    <text x="766" y="108" fill="#526A68" font-family="Arial, sans-serif" font-size="13">Trips</text>
+    <text x="817" y="108" fill="#526A68" font-family="Arial, sans-serif" font-size="13">About</text>
+    <rect x="950" y="88" width="116" height="36" rx="18" fill="#13877F"/>
+    <text x="973" y="111" fill="white" font-family="Arial, sans-serif" font-size="12" font-weight="700">Sign in</text>
+    <text x="124" y="191" fill="#13877F" font-family="Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="2">YOUR NEXT ADVENTURE STARTS HERE</text>
+    <text x="124" y="239" fill="#183B3B" font-family="Arial, sans-serif" font-size="38" font-weight="700">Find a place</text>
+    <text x="124" y="283" fill="#183B3B" font-family="Arial, sans-serif" font-size="38" font-weight="700">that feels like</text>
+    <text x="124" y="327" fill="#13877F" font-family="Arial, sans-serif" font-size="38" font-weight="700">a getaway.</text>
+    <text x="124" y="365" fill="#6D807D" font-family="Arial, sans-serif" font-size="14">Thoughtful stays and unforgettable places,</text>
+    <text x="124" y="387" fill="#6D807D" font-family="Arial, sans-serif" font-size="14">all in one simple search.</text>
+    <rect x="124" y="419" width="143" height="42" rx="21" fill="#13877F"/>
+    <text x="148" y="445" fill="white" font-family="Arial, sans-serif" font-size="13" font-weight="700">Explore stays</text>
+    <g clip-path="url(#scene)">
+      <rect x="639" y="126" width="465" height="358" fill="url(#sky)"/>
+      <circle cx="1003" cy="199" r="37" fill="#F7C77E"/>
+      <path d="M625 335L767 193L851 276L930 206L1123 370V494H625V335Z" fill="#8CB7A0"/>
+      <path d="M755 252L767 193L797 223L778 217L767 207L762 232L755 252Z" fill="#F4F2E7"/>
+      <path d="M909 228L930 206L965 236L940 228L929 219L920 232L909 228Z" fill="#F4F2E7"/>
+      <path d="M639 308C727 278 775 315 848 301C932 285 1012 278 1104 315V484H639V308Z" fill="url(#sea)"/>
+      <path d="M639 345C731 327 809 353 885 337C964 320 1037 328 1104 348" stroke="#B8E5D3" stroke-width="4" stroke-linecap="round" opacity=".8"/>
+      <path d="M639 388C713 370 774 393 848 379" stroke="#A8DCD0" stroke-width="3" stroke-linecap="round" opacity=".6"/>
+      <path d="M793 346C820 294 856 265 897 248C931 234 970 241 1000 263C1030 285 1055 320 1070 352V386H793V346Z" fill="url(#hill)"/>
+      <path d="M884 297C907 280 927 276 949 280" stroke="#86B889" stroke-width="7" stroke-linecap="round"/>
+      <path d="M834 345C851 323 868 315 888 312" stroke="#77AE83" stroke-width="6" stroke-linecap="round"/>
+      <path d="M703 282C719 263 733 247 746 231" stroke="#426D55" stroke-width="8" stroke-linecap="round"/>
+      <path d="M739 238C721 235 709 226 704 213C720 214 732 222 739 238Z" fill="#438264"/>
+      <path d="M739 237C739 219 747 206 761 199C761 216 753 229 739 237Z" fill="#559774"/>
+      <path d="M683 342C698 327 712 315 726 307" stroke="#52785B" stroke-width="7" stroke-linecap="round"/>
+      <path d="M716 310C700 309 689 301 684 290C699 290 710 297 716 310Z" fill="#4B8A68"/>
+      <path d="M1015 334C1032 318 1044 307 1058 300" stroke="#426D55" stroke-width="7" stroke-linecap="round"/>
+      <path d="M1047 303C1032 301 1022 293 1019 283C1034 284 1044 291 1047 303Z" fill="#4B8A68"/>
+      <path d="M841 177C859 166 877 166 893 174" stroke="white" stroke-width="3" stroke-linecap="round" opacity=".75"/>
+      <path d="M865 188C879 181 891 182 902 188" stroke="white" stroke-width="2" stroke-linecap="round" opacity=".6"/>
+      <rect x="662" y="149" width="96" height="27" rx="13.5" fill="white" fill-opacity=".92"/>
+      <circle cx="678" cy="162.5" r="4" fill="#13877F"/>
+      <text x="689" y="167" fill="#315B58" font-family="Arial, sans-serif" font-size="10" font-weight="700">COASTAL ESCAPE</text>
+    </g>
+    <rect x="153" y="499" width="894" height="62" rx="16" fill="white" stroke="#E4ECE9"/>
+    <circle cx="190" cy="530" r="14" fill="#E8F5F1"/>
+    <path d="M190 523V530L195 533" stroke="#13877F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="216" y="525" fill="#758683" font-family="Arial, sans-serif" font-size="10" font-weight="700" letter-spacing=".7">DESTINATION</text>
+    <text x="216" y="545" fill="#244442" font-family="Arial, sans-serif" font-size="13" font-weight="700">Where to?</text>
+    <path d="M412 514V546" stroke="#E6EEEB"/>
+    <circle cx="450" cy="530" r="14" fill="#E8F5F1"/>
+    <path d="M444 530H456M450 524V536" stroke="#13877F" stroke-width="1.7" stroke-linecap="round"/>
+    <text x="476" y="525" fill="#758683" font-family="Arial, sans-serif" font-size="10" font-weight="700" letter-spacing=".7">CHECK IN</text>
+    <text x="476" y="545" fill="#244442" font-family="Arial, sans-serif" font-size="13" font-weight="700">Add dates</text>
+    <path d="M663 514V546" stroke="#E6EEEB"/>
+    <circle cx="700" cy="530" r="14" fill="#E8F5F1"/>
+    <circle cx="700" cy="526" r="3" stroke="#13877F" stroke-width="1.6"/>
+    <path d="M694 538C695 534 697 532 700 532C703 532 705 534 706 538" stroke="#13877F" stroke-width="1.6" stroke-linecap="round"/>
+    <text x="726" y="525" fill="#758683" font-family="Arial, sans-serif" font-size="10" font-weight="700" letter-spacing=".7">TRAVELERS</text>
+    <text x="726" y="545" fill="#244442" font-family="Arial, sans-serif" font-size="13" font-weight="700">2 guests</text>
+    <rect x="878" y="510" width="148" height="40" rx="12" fill="#13877F"/>
+    <circle cx="903" cy="530" r="6" stroke="white" stroke-width="1.7"/>
+    <path d="M907.5 534.5L912 539" stroke="white" stroke-width="1.7" stroke-linecap="round"/>
+    <text x="921" y="535" fill="white" font-family="Arial, sans-serif" font-size="12" font-weight="700">Search stays</text>
+  </g>
+</svg>

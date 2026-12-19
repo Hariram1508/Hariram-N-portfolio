@@ -237,4 +237,15 @@ export const projects = [
     live: "https://netflix-clone-ecru-seven.vercel.app/",
     code: "https://github.com/Hariram1508/netflix-clone",
   },
+   {
+    title: "travel-booking",
+    category: "Frontend",
+    tag: "Vite App",
+    image: "/projects/Travel-Booking.svg",
+    description:
+      "Travel booking app built with Vite and React featuring a responsive UI, destination browsing, and localStorage-based booking functionality.",
+    tech: ["vite", "JavaScript", "localStorage", "CSS"],
+    live: "https://travel-booking-one-drab.vercel.app/",
+    code: "https://github.com/Hariram1508/travel-booking",
+  },
 ];
