@@ -195,14 +195,15 @@ export const projects = [
     code: "https://github.com/Hariram1508/hotel-booking-system",
   },
   {
-    title: "E-Learning Platform",
+    title: "learnsphere-E-Learning Platform",
     category: "Full Stack",
     tag: "Full Stack",
     image: "/projects/elearning.jpg",
     description:
       "Full-stack online learning platform featuring structured frontend and backend services for course browsing and student learning.",
     tech: ["React", "Node.js", "Express", "JavaScript"],
-    code: "https://github.com/Hariram1508/Elearning-platform",
+    live: "https://learnsphere-elearning-platform.vercel.app/",
+    code: "https://github.com/Hariram1508/learnsphere-elearning-platform",
     
   },
   {
