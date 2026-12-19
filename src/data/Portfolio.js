@@ -226,4 +226,15 @@ export const projects = [
     tech: ["React", "JavaScript", "localStorage", "CSS"],
     code: "https://github.com/Hariram1508/To-Do-List",
   },
+  {
+    title: "netflix-clone",
+    category: "Frontend",
+    tag: "Vite App",
+    image: "/projects/Netflix-Clone.jpg",
+    description:
+      "Netflix clone built with Vite and React featuring a responsive UI, movie browsing, and localStorage-based watchlist functionality.",
+    tech: ["vite", "JavaScript", "localStorage", "CSS"],
+    live: "https://netflix-clone-ecru-seven.vercel.app/",
+    code: "https://github.com/Hariram1508/netflix-clone",
+  },
 ];
