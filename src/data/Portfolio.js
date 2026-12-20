@@ -184,9 +184,20 @@ export const projects = [
     code: "https://github.com/Hariram1508/Restaurant-management",
   },
   {
+    title: "Smart Job Application Tracker",
+    category: "Full Stack",
+    tag: " Full Stack · Live",
+    image: "/projects/job-tracker.svg",
+    description:
+      "Full-stack job application tracking platform with user authentication, job search, application management, and status updates.",
+    tech: [ "vite 8", "Node.js", "Express", "MongoDB"],
+    live: "https://career-ai-smart-job-application-git-main-harirams-projects.vercel.app/",
+    code: "https://github.com/Hariram1508/Career-AI---Smart-Job-Application",
+  },
+  {
     title: "Hotel Booking System",
     category: "Full Stack",
-    tag: "MERN · Live",
+    tag: "MERN· Live",
     image: "/projects/Hotel-booking-system.jpg",
     description:
       "Full-stack hotel booking platform with role-based auth (Customer & Admin), room availability search, reservation booking, and management dashboard.",
