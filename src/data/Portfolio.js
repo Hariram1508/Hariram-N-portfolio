@@ -172,6 +172,17 @@ export const projects = [
     live: "https://client-seven-mu-67.vercel.app",
     code: "https://github.com/Hariram1508/student-attendance-system",
   },
+   {
+    title: "LIFEFLOW-BLOOD-BANK",
+    category: "Full Stack",
+    tag: "Full Stack · Live",
+    image: "/projects/bloodbank.jpg",
+    description:
+      "A comprehensive blood bank management system with donor registration, blood inventory tracking, and request management.",
+    tech: ["React", "Tailwind CSS", "Node.js", "Express 5", "MongoDB"],
+    live: "https://lifeflow-blood-bank-vert.vercel.app/",
+    code: "https://github.com/Hariram1508/LIFEFLOW-BLOOD-BANK",
+  },
   {
     title: "Smart Restaurant Management",
     category: "Full Stack",
@@ -197,7 +208,7 @@ export const projects = [
   {
     title: "Hotel Booking System",
     category: "Full Stack",
-    tag: "MERN· Live",
+    tag: " Full Stack · Live",
     image: "/projects/Hotel-booking-system.jpg",
     description:
       "Full-stack hotel booking platform with role-based auth (Customer & Admin), room availability search, reservation booking, and management dashboard.",
