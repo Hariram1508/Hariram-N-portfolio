@@ -172,11 +172,11 @@ export const projects = [
     live: "https://client-seven-mu-67.vercel.app",
     code: "https://github.com/Hariram1508/student-attendance-system",
   },
-   {
+  {
     title: "LIFEFLOW-BLOOD-BANK",
     category: "Full Stack",
     tag: "Full Stack · Live",
-    image: "/projects/bloodbank.jpg",
+    image: "/projects/LIFEFLOW-BLOOD-BANK.jpg",
     description:
       "A comprehensive blood bank management system with donor registration, blood inventory tracking, and request management.",
     tech: ["React", "Tailwind CSS", "Node.js", "Express 5", "MongoDB"],
